@@ -1,1 +1,1 @@
-**[LinkedIn](www.linkedin.com/in/MatheusAndradeGomes)**
+[LinkedIn](www.linkedin.com/in/MatheusAndradeGomes)
