@@ -2,8 +2,9 @@
 
 ## 1.1 - Criar a estrutura de um documento
 ### Semântica HTML 5
+Um elemento semântico descreve claramente seu significado.
 
-<article> Defines self-contained areas on a page
+`<article>` Defines self-contained areas on a page
 <aside> Defines smaller content areas outside the flow of a webpage
 <figcaption> Defines the caption of a figure element
 <figure> Defines content that contains a figure, such as an image, chart, or picture
